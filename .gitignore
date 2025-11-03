@@ -1,0 +1,42 @@
+# Repository-level .gitignore
+# Ignore Python virtual environments (common names)
+venv/
+.venv/
+.venv312/
+env/
+ENV/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment files
+.env
+.env.local
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swo
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build / distribution
+dist/
+build/
+*.egg-info/
+
+# Machine learning artifacts
+*.pkl
+*.joblib
+
+# Logs
+*.log
+
+# Ignore the project-level venv inside shipsense-backend (if present)
+/shipsense-backend/venv/
+/shipsense-backend/.venv312/
